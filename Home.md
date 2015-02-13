@@ -21,6 +21,9 @@
 * 版本控制，支持灰度发布
 * 支持为配置项添加注释
 
+#### RELEASE NOTES
+[https://github.com/dangdangdotcom/config-toolkit/wiki/release-notes](https://github.com/dangdangdotcom/config-toolkit/wiki/release-notes "Release Notes")
+
 #### 词典
 * ConfigFactory - 配置工厂，用于定义zookeeper地址及配置根目录
 * ConfigNode - 配置组，一组配置信息，对应于遗留系统中的properties属性文件
