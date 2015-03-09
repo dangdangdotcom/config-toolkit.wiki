@@ -14,3 +14,9 @@
 1. 版本管理
 2. 属性项注释
 3. 修复本地快照文件位置
+
+#### Version 2.0.1
+1. 添加RefreshableBox
+
+#### Version 2.0.2
+1. 覆写OverridedConfigNode的get方法, 兼容SPEL
