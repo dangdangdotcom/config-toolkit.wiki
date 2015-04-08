@@ -20,3 +20,6 @@
 
 #### Version 2.0.2
 1. 覆写OverridedConfigNode的get方法, 兼容SPEL
+
+#### Version 2.0.3
+1. 为PropertySource定义惟一id
