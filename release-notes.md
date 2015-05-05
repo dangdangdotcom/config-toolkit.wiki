@@ -23,3 +23,7 @@
 
 #### Version 2.0.3
 1. 为PropertySource定义惟一id
+
+#### Version 3.0.0
+1. 重构代码结构，提供SPI扩展接口
+2. 添加多配置源支持，如zookeeper、本地文件、http协议
