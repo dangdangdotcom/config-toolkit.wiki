@@ -29,3 +29,6 @@
 2. 添加多配置源支持，如zookeeper、本地文件、http协议
 3. 删除ConfigFactory，使用ConfigProfile完全替代ConfigFactory
 4. ConfigNode改名为ConfigGroup
+
+#### Version 3.0.2
+1. 替换ConfigGroup的基类为ConcurrentHashMap，简化同步控制逻辑
