@@ -32,3 +32,6 @@
 
 #### Version 3.0.2
 1. 替换ConfigGroup的基类为ConcurrentHashMap，简化同步控制逻辑
+
+#### Version 3.1.0
+1. 修正使用嵌套的ConfigGroup时在SPEL表达式中无法正确取值的问题
