@@ -36,5 +36,5 @@
 #### Version 3.1.0
 1. 修正使用嵌套的ConfigGroup时在SPEL表达式中无法正确取值的问题
 
-#### Version 3.1.1
+#### Version 3.1.2
 1. 修复bug: 旧缓存中过期的属性值无法被删除
