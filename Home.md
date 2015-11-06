@@ -30,7 +30,7 @@
 
 ### 核心概念
 
-ConfigGroup封装一组配置数据，负载加载指定配置组在资源中的数据.
+ConfigGroup封装一组配置数据，加载指定配置组在资源中的数据.
 
 ConfigGroup封装了数据源的变化事件，从ConfigGroup中获取的配置数据永远是最新的.
 
