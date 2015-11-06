@@ -6,15 +6,9 @@
 
 <hr>
 
-### 社区
-* QQ群: 457997852
-
 ### 依赖
 * JAVA 7+
 * TOMCAT 7+ for ConfigWeb
-
-### RELEASES
-文档: [https://github.com/dangdangdotcom/config-toolkit/wiki](https://github.com/dangdangdotcom/config-toolkit/wiki "https://github.com/dangdangdotcom/config-toolkit/wiki")
 
 ### 模块
 * Config Toolkit - 封装应用属性配置的获取及更新
