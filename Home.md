@@ -1,10 +1,3 @@
-# 分布配置工具包
-
-<h1>Config Toolkit V3.1.2 RELEASED</h1>
-
-### ${rootNode}/${version}/${group}/${keyValues}
-
-<hr>
 
 ### 依赖
 * JAVA 7+
