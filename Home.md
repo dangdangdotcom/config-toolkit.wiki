@@ -22,7 +22,7 @@
 * 需要热更新，不需要初始化的，将ConfigGroup以Map的方式注入bean，每次在Map中拿配置
 * 需要热更新，需要初始化的，使用RefreshableBox
 
-由上到下API侵入性依次变强
+自上而下API侵入性依次变强
 
 ### 词典
 * ConfigProfile - 配置参数,根据不同的资源类型加载配置组
