@@ -134,13 +134,19 @@ Config-toolkit支持：
 一般linux系统都带有python，可以使用python脚本方便生成：
 
 
+>  ##python脚本生成密码,参考以下命令
+>
 > `python -c "import hashlib;print hashlib.sha1('abc').hexdigest();"`
 > 
 > `# a9993e364706816aba3e25717850c26c9cd0d89d`
 >
->  ##首次创建根节点及相应节点，参考下面两行命令
-> `echo "create /aaa 1" |./zkCli.sh -server localhost:2181`
+>  ##首次创建根节点及相应节点,参考下面两行命令
+>
+> `echo "create /aaa 1" |./zkCli.sh -server localhost:2181` 
+>
 > `echo "create /aaa/bbb 1" |./zkCli.sh -server localhost:2181`
+>
+>  ##对节点密码进行修改,参考以下命令
 >
 > `echo "set /aaa/bbb a9993e364706816aba3e25717850c26c9cd0d89d" |./zkCli.sh -server localhost:2181`
 
