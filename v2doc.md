@@ -137,7 +137,11 @@ Config-toolkit支持：
 > `python -c "import hashlib;print hashlib.sha1('abc').hexdigest();"`
 > 
 > `# a9993e364706816aba3e25717850c26c9cd0d89d`
-> 
+>
+>  ##首次创建根节点及相应节点，参考下面两行命令
+> `echo "create /aaa 1" |./zkCli.sh -server localhost:2181`
+> `echo "create /aaa/bbb 1" |./zkCli.sh -server localhost:2181`
+>
 > `echo "set /aaa/bbb a9993e364706816aba3e25717850c26c9cd0d89d" |./zkCli.sh -server localhost:2181`
 
 ![Config Web Snapshot](http://crnlmchina.github.io/config-web2.jpg)
