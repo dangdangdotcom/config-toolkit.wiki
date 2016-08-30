@@ -32,6 +32,6 @@
 
 ConfigGroup封装一组配置数据，加载指定配置组在资源中的数据.
 
-ConfigGroup封装了数据源的变化事件，从ConfigGroup中获取的配置数据永远是最新的.
+ConfigGroup封装了数据源的变化事件，从ConfigGroup中获取的配置数据保持最新.
 
 为了减弱Config Toolkit的侵入性，ConfigGroup继承自Map<String,String>，使用者可以将ConfigGroup以Map的形式注入到业务bean中.
