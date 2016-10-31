@@ -4,6 +4,20 @@
 * Spring 4.3.x
 * Spring Boot 1.4.x
 
+### Add spring cloud dependency
+```
+<dependency>
+	<groupId>org.springframework.cloud</groupId>
+	<artifactId>spring-cloud-context</artifactId>
+	<version>1.0.2.RELEASE</version>
+</dependency>
+<dependency>
+  <groupId>org.springframework.boot</groupId>
+  <artifactId>spring-boot-autoconfigure</artifactId>
+  <version>1.4.1.RELEASE</version>
+</dependency>
+```
+
 ### Mark the bean with @RefreshScope and @EnableAutoConfiguration
 ```
 @Component("exampleBeanWithSpel")
