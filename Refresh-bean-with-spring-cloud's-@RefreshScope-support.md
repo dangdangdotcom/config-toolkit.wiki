@@ -58,3 +58,6 @@ cg1.register(new IObserver() {
 	}
 });
 ```
+
+### Example code
+[config-toolkit-demo](https://github.com/dangdangdotcom/config-toolkit/tree/master/config-toolkit-demo)
