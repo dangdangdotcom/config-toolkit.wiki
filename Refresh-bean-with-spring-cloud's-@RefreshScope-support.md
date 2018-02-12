@@ -12,9 +12,9 @@
 	<version>1.0.2.RELEASE</version>
 </dependency>
 <dependency>
-  <groupId>org.springframework.boot</groupId>
-  <artifactId>spring-boot-autoconfigure</artifactId>
-  <version>1.4.1.RELEASE</version>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-autoconfigure</artifactId>
+	<version>1.4.1.RELEASE</version>
 </dependency>
 ```
 
